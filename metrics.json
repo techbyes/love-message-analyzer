@@ -1,0 +1,68 @@
+{
+  "model": "distilbert-base-uncased-finetuned-sst-2-english",
+  "dataset": "built-in fallback test set",
+  "sample_count": 10,
+  "metrics": {
+    "accuracy": 0.9,
+    "precision": 0.8333333333333334,
+    "recall": 1.0,
+    "f1": 0.9090909090909091,
+    "tp": 5,
+    "tn": 4,
+    "fp": 1,
+    "fn": 0,
+    "n": 10
+  },
+  "predictions_preview": [
+    {
+      "text": "I love you so much, you make me happier every day.",
+      "gold": "POSITIVE",
+      "pred": "POSITIVE"
+    },
+    {
+      "text": "You are the worst thing that ever happened to me.",
+      "gold": "NEGATIVE",
+      "pred": "NEGATIVE"
+    },
+    {
+      "text": "I can't stop thinking about you, you're wonderful.",
+      "gold": "POSITIVE",
+      "pred": "POSITIVE"
+    },
+    {
+      "text": "I don't like you anymore.",
+      "gold": "NEGATIVE",
+      "pred": "NEGATIVE"
+    },
+    {
+      "text": "Being with you is the best part of my life.",
+      "gold": "POSITIVE",
+      "pred": "POSITIVE"
+    },
+    {
+      "text": "You broke my heart and left me alone.",
+      "gold": "NEGATIVE",
+      "pred": "POSITIVE"
+    },
+    {
+      "text": "I appreciate your kindness and everything you do.",
+      "gold": "POSITIVE",
+      "pred": "POSITIVE"
+    },
+    {
+      "text": "I'm tired of your lies.",
+      "gold": "NEGATIVE",
+      "pred": "NEGATIVE"
+    },
+    {
+      "text": "Every moment with you feels special.",
+      "gold": "POSITIVE",
+      "pred": "POSITIVE"
+    },
+    {
+      "text": "This relationship has ruined me.",
+      "gold": "NEGATIVE",
+      "pred": "NEGATIVE"
+    }
+  ]
+}
